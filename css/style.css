@@ -1,0 +1,381 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050a14;
+    color: white;
+}
+
+
+.hero {
+    height: 100vh;
+    background: url(../imagenes/hero.png) center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 80px;
+}
+
+.body {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(5,10,20,0.9), rgba(5,10,20,0.2));
+}
+
+.hero-content {
+    position: relative;
+}
+
+.tag {
+    font-size: 12px;
+    color: #6fbfff;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero span {
+    color: #5ce1ff;
+}
+
+.description {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.botones {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.primero {
+    background: #5ce1ff;
+    color: black;
+}
+
+.segundo {
+    border: 1px solid #5ce1ff;
+    color: #5ce1ff;
+}
+
+
+.categorias {
+    padding: 80px;
+}
+
+.categories h2 {
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+}
+
+.card {
+    flex: 1;
+    height: 220px;
+    background-position: center;
+    border-radius: 12px;
+    position: relative;
+    display: flex;
+}
+
+.card1 {
+    background-image: url(../imagenes/card1.png);
+}
+
+.card2 {
+    background-image: url(../imagenes/card2.png);
+}
+
+.card3 {
+    background-image: url(../imagenes/card3.png);
+}
+
+
+.card-before {
+    position: absolute;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}
+
+.card-content {
+    position:relative ;
+    padding: 20px;
+}
+
+.card h3 {
+    margin-bottom: 5px;
+}
+
+.card p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.card a {
+    color: #5ce1ff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer {
+    padding: 80px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(120deg, rgba(10,18,36,0.9), rgba(5,10,20,0.95)),
+        url(../imagenes/card4.png);
+}
+
+.footer-contenido {
+    max-width: 500px;
+}
+
+.peripherals p {
+    margin: 15px 0;
+    color: #aaa;
+}
+
+.botonline {
+    border: 1px solid white;
+    color: rgb(91, 187, 231);
+}
+
+body {
+    background-color: #0b0f1a;
+    color: white;
+    font-family: Arial;
+    margin: 0;
+    padding: 20px;
+}
+
+.titulo {
+    margin-bottom: 20px;
+}
+
+.contenedor {
+    display: flex;
+    gap: 20px;
+}
+
+.tarjeta {
+    background-color: #131a2a;
+    padding: 15px;
+    width: 220px;
+    border-radius: 12px;
+    position: relative;
+}
+
+
+.imagen {
+    width: 100%;
+    height: 140px;
+    border-radius: 8px;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.ft1 {
+    background-image: url("../imagenes/tarjeta_grafica.png");
+}
+
+.ft2 {
+    background-image: url("../imagenes/cpu.png");
+}
+
+.ft3 {
+    background-image: url("../imagenes/raton.png");
+}
+
+.ft4 {
+    background-image: url("../imagenes/ram.png");
+}
+
+.marca {
+    font-size: 10px;
+    color: #6ee7ff;
+    margin-top: 10px;
+}
+
+.nombre {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.tags span {
+    background-color: #2a1f4a;
+    color: #c084fc;
+    font-size: 10px;
+    padding: 3px 6px;
+    margin-right: 5px;
+    border-radius: 5px;
+}
+
+.precio {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.carrito {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: #6ee7ff;
+    color: black;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.graf {
+    background-color: #131a2a;
+    border: 7px white;
+    display: flex;
+    padding: 40px;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px;
+    border-radius: 15px;
+    max-width: 900px;
+    color: white;
+    font-family: sans-serif;
+
+}
+
+.graf5 {
+    color: #48e5c2;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+.trjx {
+    display: flex;
+    font-size: 2.5rem;
+}
+
+.text {
+    color: #a0a0a0;
+    max-width: 400px;
+    margin: 15px 0;
+}
+
+.btn {
+    background-color: #48e5c2;
+    color: #000;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: 100;
+}
+
+.promo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+    margin: 80px;
+    border: 2px solid #5ce1ff;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #050a14, #0c1326);
+}
+
+.promo-texto {
+    max-width: 500px;
+}
+
+.promo-img {
+    width: 300px;
+    height: 200px;
+    background-image: url(../imagenes/tarjeta_grafica2.png);
+    background-size: cover;
+    background-position: center;
+}
+
+
+body {
+    background-color: #0b0f1a;
+    color: white;
+    font-family: Arial;
+    margin: 0;
+    padding: 40px;
+}
+
+.bloque {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.descripcion {
+    color: #9ca3af;
+    margin-bottom: 40px;
+    font-size: 14px;
+}
+
+.cajas {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.caja {
+    background-color: #131a2a;
+    padding: 25px;
+    width: 400px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.azul {
+    border-left: 3px solid #22d3ee;
+}
+
+.morado {
+    border-left: 3px solid #a855f7;
+}
+
+.icono {
+    background-color: #1f2937;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    margin-bottom: 10px;
+}
+
+.caja p {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.detalle {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #6ee7ff;
+}
+
+.enlace {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #a855f7;
+}
